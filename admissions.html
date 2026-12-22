@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joining &amp; TAMISEMI | Abdul Rahim Busoka Secondary School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand-wrap">
+        <div class="school-badge">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#14532d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v8"/><path d="M8 12h8"/>
+          </svg>
+        </div>
+        <div class="logo">
+          ABDUL RAHIM BUSOKA SECONDARY SCHOOL
+          <span>"Education for Liberation" | NECTA S5394</span>
+        </div>
+      </a>
+      <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
+      <nav>
+        <ul id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; Admin</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html" class="active">Joining &amp; TAMISEMI</a></li>
+          <li><a href="gallery.html">Campus Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Admissions &amp; Student Reporting Guide</h2>
+      <p>How Form I and Form V students join Abdul Rahim Busoka Secondary School (S5394)</p>
+    </div>
+
+    <div class="bento-grid" style="margin-bottom:45px;">
+      <div class="bento-card">
+        <div class="bento-icon"><strong>1</strong></div>
+        <h3>TAMISEMI Placement</h3>
+        <p>Form I and Form V placements are issued centrally by PO-RALG (TAMISEMI) based on PSLE and CSEE national exam results.</p>
+      </div>
+      <div class="bento-card">
+        <div class="bento-icon"><strong>2</strong></div>
+        <h3>Download Joining Instructions</h3>
+        <p>Selected students download the official S5394 Joining Instructions PDF from TAMISEMI or collect a copy at the school office.</p>
+      </div>
+      <div class="bento-card">
+        <div class="bento-icon"><strong>3</strong></div>
+        <h3>Prepare Uniform &amp; Medical Form</h3>
+        <p>Complete the medical examination form at a government hospital and prepare official school uniforms and stationery.</p>
+      </div>
+      <div class="bento-card">
+        <div class="bento-icon"><strong>4</strong></div>
+        <h3>Report to Busoka Campus</h3>
+        <p>Arrive on the official opening date with a parent/guardian for registration and dormitory or class allocation.</p>
+      </div>
+    </div>
+
+    <div class="grid-2" style="align-items:start;">
+      <div class="mv-card">
+        <span class="pill-badge">Reporting Checklist</span>
+        <h3 style="margin-bottom:15px; color:#0f172a;">Required Documents on Arrival</h3>
+        <ul style="padding-left:20px; color:#374151; line-height:1.9;">
+          <li>TAMISEMI Selection Letter / Placement Slip</li>
+          <li>Completed Medical Examination Form (signed by a Government Medical Officer)</li>
+          <li>Copy of Birth Certificate</li>
+          <li>Four (4) recent passport-size photographs</li>
+          <li>Result slip / leaving certificate from previous school</li>
+          <li>Official school uniform &amp; boarding requirements (for Form V boarders)</li>
+        </ul>
+        <div style="margin-top:20px;">
+          <a href="https://tamisemi.go.tz" target="_blank" class="btn-dark" style="display:inline-block;">Open TAMISEMI Portal</a>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <h3 style="color:#0f172a; margin-bottom:14px;">Parent / Transfer Student Inquiry</h3>
+        <form onsubmit="handleFormSubmit(event, 'join-msg')">
+          <div class="form-group">
+            <label>Student Full Name</label>
+            <input type="text" required placeholder="Enter student name">
+          </div>
+          <div class="form-group">
+            <label>Entry Category</label>
+            <select required>
+              <option value="Form One">Form One (TAMISEMI Selection)</option>
+              <option value="Form Five">Form Five Girls' Boarding (TAMISEMI)</option>
+              <option value="Transfer">Public School Transfer Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Parent / Guardian Phone Number</label>
+            <input type="tel" required placeholder="07XX XXX XXX">
+          </div>
+          <div class="form-group">
+            <label>Question / Message</label>
+            <textarea rows="3" required placeholder="Ask about reporting dates, uniform specifications, or transfers..."></textarea>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Submit Inquiry</button>
+        </form>
+        <div class="alert-success" id="join-msg">
+          Thank you! Your inquiry has been noted. For urgent reporting assistance, call the school office on 0753 062 074.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">Abdul Rahim Busoka Sec. School</div>
+        <p>Public Secondary School under Kahama Municipal Council, Shinyanga Region, Tanzania.</p>
+        <p>Busoka Ward, Kahama TC (P.O. Box 347, Kahama)</p>
+        <p>Phone: 0753 062 074</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; Admin</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Joining &amp; TAMISEMI</a></li>
+          <li><a href="gallery.html">Campus Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Official Portals</h4>
+        <ul class="footer-links">
+          <li><a href="https://necta.go.tz" target="_blank">NECTA Results (S5394)</a></li>
+          <li><a href="https://tamisemi.go.tz" target="_blank">TAMISEMI Selections</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Abdul Rahim Busoka Secondary School — "Education for Liberation". All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
